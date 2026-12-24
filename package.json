@@ -1,0 +1,14 @@
+{
+  "name": "devrik",
+  "version": "1.0.0",
+  "description": "A compiler that turns arithmetic into thousands of dominoes, and the physics that lets them fall.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "test": "node --test",
+    "build": "node tools/build.mjs"
+  }
+}

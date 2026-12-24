@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devrik</title>
+<meta name="description" content="A compiler that turns arithmetic into thousands of dominoes, and the physics that lets them fall.">
+<meta name="theme-color" content="#0c1530">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c1530'/%3E%3Crect x='6' y='8' width='4' height='17' rx='1' fill='%23fff3d6'/%3E%3Crect x='12' y='8' width='4' height='17' rx='1' fill='%23ffb80f' transform='rotate(17 14 25)'/%3E%3Crect x='17' y='8' width='4' height='17' rx='1' fill='%23fa4540' transform='rotate(42 19 25)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" tabindex="-1"></canvas>
+
+<header>
+  <h1 aria-label="Devrik"><span aria-hidden="true"><i>d</i><i>e</i><i>v</i><i>r</i><i>i</i><i>k</i></span></h1>
+  <p id="tagline"></p>
+  <p id="facts"></p>
+</header>
+
+<nav>
+  <button id="how" class="link"></button>
+  <button id="real" class="link"></button>
+  <button id="sound" class="link" aria-pressed="true"></button>
+  <button id="language" class="link"></button>
+</nav>
+
+<div id="chips">
+  <div class="tools" role="group">
+    <button id="touch" aria-pressed="true"></button>
+    <button id="take" aria-pressed="false"></button>
+  </div>
+  <button id="putback" hidden></button>
+  <button id="camera"></button>
+</div>
+
+<p id="result" role="status" aria-live="polite"></p>
+
+<section id="bar">
+  <div class="time">
+    <input id="scrub" type="range" min="0" max="1000" value="0" step="1">
+    <div class="speeds" role="group" id="speeds"><button data-rate="0.1">0,1×</button><button data-rate="0.4">0,4×</button><button data-rate="1" aria-pressed="true">1×</button><button data-rate="3">3×</button></div>
+  </div>
+  <div class="row">
+    <div class="sum" id="sum">
+      <div class="number" data-of="a"><button class="step" data-step="-1">−</button><output></output><button class="step" data-step="1">+</button><span class="bits" aria-hidden="true"></span></div>
+      <button id="op"></button>
+      <div class="number" data-of="b"><button class="step" data-step="-1">−</button><output></output><button class="step" data-step="1">+</button><span class="bits" aria-hidden="true"></span></div>
+    </div>
+    <button id="go"></button>
+  </div>
+</section>
+
+<aside id="tour" hidden>
+  <p class="count"></p>
+  <h2></h2>
+  <p class="body"></p>
+  <div class="actions"><button class="link close"></button><button class="solid next"></button></div>
+</aside>
+
+<dialog id="formula">
+  <form method="dialog">
+    <h2></h2>
+    <div id="presets"></div>
+    <label><span class="label"></span><input id="expr" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60"></label>
+    <div class="limits"><label><span data-max="a"></span><input id="maxA" type="number" min="1" max="63" value="9"></label><label><span data-max="b"></span><input id="maxB" type="number" min="1" max="63" value="9"></label></div>
+    <p id="problem" role="alert"></p>
+    <p class="help"></p>
+    <div class="actions"><button type="button" class="link close"></button><button id="make" class="solid"></button></div>
+  </form>
+</dialog>
+
+<dialog id="sheet">
+  <h2></h2>
+  <p class="intro"></p>
+  <p class="warn"></p>
+  <ul id="parts"></ul>
+  <p class="domino"></p><p class="planks"></p>
+  <div class="actions"><button type="button" class="link close"></button><button type="button" class="link small"></button><button type="button" class="solid plan"></button></div>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
