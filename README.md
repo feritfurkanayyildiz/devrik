@@ -2,6 +2,8 @@
 
 **Type a formula. Get a machine made of dominoes that works it out when you push the first one.**
 
+### [▶ Try it in your browser](https://devrik.feritfurkanayyildiz.workers.dev/)
+
 ![A push starts two waves. One sets the numbers, the other finds its way through forks and walls, and white dominoes fall into the number 12](docs/run.webp)
 
 This is 7 + 5. The board holds 6,345 dominoes, 2,707 of them fall, and 18 seconds later the display says 12.
@@ -15,18 +17,21 @@ out and the sum can go wrong.
 
 ## Try it
 
-Open [`dist/index.html`](dist/index.html), press **Download raw file** at the top right, and open the file in your
-browser. That one file of 206 KB is everything. There is nothing to install, and it works offline.
+Open **[devrik.feritfurkanayyildiz.workers.dev](https://devrik.feritfurkanayyildiz.workers.dev/)**. There is nothing to install and no
+account.
 
 - **Push the first one** and follow the wave.
 - **Slow it down** to a tenth, or drag the time back and forth. The run is recorded as it is worked out.
 - **Take one out** and guess which strokes of the answer will be missing.
 - **Push another domino** while the first wave is still on its way.
 - **Write your own formula.** `+ - * / % ^`, comparisons, `min`, `max`, `gcd`, `abs`, `sqrt` and `prime` all work, with
-  answers from 0 to 999. Try `prime(a*10+b)` or `max(a,b)-min(a,b)`.
+  answers from 0 to 999. Try [`prime(a*10+b)`](https://devrik.feritfurkanayyildiz.workers.dev/#f=prime%28a%2A10%2Bb%29&maxa=9&maxb=9&a=9&b=7).
 - **How does it work?** is a tour in seven steps, played by the machine in front of you.
 
-The address of the page always describes the machine you see, so a bookmark brings it back.
+The address of the page always describes the machine you see, so you can send it to somebody.
+
+You can also keep Devrik: open [`dist/index.html`](dist/index.html), press **Download raw file** at the top right, and open
+the file in your browser. That one file of 206 KB is everything, and it works offline.
 
 ## One rule
 
@@ -94,17 +99,19 @@ call it static timing analysis.
 
 This is `a*b` after 9 × 9 = 81. 4,290 of its 16,432 dominoes have fallen, in 26 seconds.
 
+Touch a formula to open its machine:
+
 | Formula | a and b up to | Dominoes | Floor |
 |---|:-:|--:|--:|
-| `a>b` | 9 | 1,497 | 1.8 × 4.0 m |
-| `a+b` | 3 | 1,625 | 2.1 × 3.0 m |
-| `a-b` | 9 | 2,918 | 2.7 × 5.2 m |
-| `prime(a*10+b)` | 9 | 4,374 | 3.3 × 5.5 m |
-| `max(a,b)` | 9 | 4,769 | 3.4 × 5.4 m |
-| `a+b` | 9 | 6,345 | 4.9 × 6.3 m |
-| `gcd(a,b)` | 9 | 9,376 | 6.0 × 7.7 m |
-| `a*b` | 9 | 16,432 | 9.1 × 10.2 m |
-| `a+b` | 49 | 40,645 | 16.9 × 17.0 m |
+| [`a>b`](https://devrik.feritfurkanayyildiz.workers.dev/#f=a%3Eb&maxa=9&maxb=9&a=7&b=5) | 9 | 1,497 | 1.8 × 4.0 m |
+| [`a+b`](https://devrik.feritfurkanayyildiz.workers.dev/#f=a%2Bb&maxa=3&maxb=3&a=3&b=2) | 3 | 1,625 | 2.1 × 3.0 m |
+| [`a-b`](https://devrik.feritfurkanayyildiz.workers.dev/#f=a-b&maxa=9&maxb=9&a=9&b=4) | 9 | 2,918 | 2.7 × 5.2 m |
+| [`prime(a*10+b)`](https://devrik.feritfurkanayyildiz.workers.dev/#f=prime%28a%2A10%2Bb%29&maxa=9&maxb=9&a=9&b=7) | 9 | 4,374 | 3.3 × 5.5 m |
+| [`max(a,b)`](https://devrik.feritfurkanayyildiz.workers.dev/#f=max%28a%2Cb%29&maxa=9&maxb=9&a=4&b=8) | 9 | 4,769 | 3.4 × 5.4 m |
+| [`a+b`](https://devrik.feritfurkanayyildiz.workers.dev/#f=a%2Bb&maxa=9&maxb=9&a=7&b=5) | 9 | 6,345 | 4.9 × 6.3 m |
+| [`gcd(a,b)`](https://devrik.feritfurkanayyildiz.workers.dev/#f=gcd%28a%2Cb%29&maxa=9&maxb=9&a=9&b=6) | 9 | 9,376 | 6.0 × 7.7 m |
+| [`a*b`](https://devrik.feritfurkanayyildiz.workers.dev/#f=a%2Ab&maxa=9&maxb=9&a=9&b=9) | 9 | 16,432 | 9.1 × 10.2 m |
+| [`a+b`](https://devrik.feritfurkanayyildiz.workers.dev/#f=a%2Bb&maxa=49&maxb=49&a=27&b=15) | 49 | 40,645 | 16.9 × 17.0 m |
 
 The page builds machines of up to 45,000 dominoes.
 
